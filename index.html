@@ -460,10 +460,10 @@ body.show-table #view-table { display:block; }
 <div class="filter-bar">
   <div class="filter-group">
     <span class="filter-label">By migration</span>
-    <button class="filter-chip active" data-filter-type="region" data-filter="none">
+    <button class="filter-chip" data-filter-type="region" data-filter="none">
       <span class="dot" style="background: #2a3540;"></span>None
     </button>
-    <button class="filter-chip" data-filter-type="region" data-filter="all">
+    <button class="filter-chip active" data-filter-type="region" data-filter="all">
       <span class="dot" style="background: var(--text-secondary);"></span>All
     </button>
     <button class="filter-chip" data-filter-type="region" data-filter="puritan">
@@ -1551,7 +1551,7 @@ document.addEventListener('DOMContentLoaded', function() {
   }
   
   // Filter chips - support two filter types: region (migration) and theme (era)
-  let activeRegion = 'none';
+  let activeRegion = 'all';
   let activeTheme = null;
   
   function applyFilters() {
